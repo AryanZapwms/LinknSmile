@@ -73,7 +73,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="../public/linknsmile_newOne.png" />
+        <link rel="icon" href="/linknsmile_newOne.png" />
       </head>
 
       <body className="font-sans antialiased">
